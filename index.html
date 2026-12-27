@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRIME DESK SOLUTIONS — PRIMEDESK SCHOOLFLOW</title>
+  <style>
+    :root { --navy:#0F2744; --blue:#1D5FA7; --bg:#F4F7FB; --card:#FFFFFF; --text:#1B2B3A; --muted:#56697B; --border:#DCE4EE; --accent:#0E9F6E; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    header { background:linear-gradient(135deg,var(--navy),var(--blue)); color:#fff; padding:44px 20px 36px; text-align:center; }
+    header .badge { display:inline-block; background:rgba(255,255,255,.16); padding:4px 12px; border-radius:999px; font-size:.82rem; letter-spacing:.04em; margin-bottom:10px; }
+    header h1 { margin:0 0 8px; font-size:1.75rem; }
+    header p { margin:0 auto; max-width:640px; opacity:.92; font-size:1rem; }
+    nav { background:#fff; border-bottom:1px solid var(--border); display:flex; flex-wrap:wrap; justify-content:center; gap:8px; padding:12px 16px; position:sticky; top:0; z-index:10; }
+    nav a { color:var(--navy); text-decoration:none; font-weight:600; font-size:.92rem; padding:7px 14px; border-radius:8px; }
+    nav a:hover, nav a.active { background:#EAF1F9; color:var(--blue); }
+    main { max-width:920px; margin:28px auto; padding:0 16px 40px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px; margin-bottom:20px; box-shadow:0 2px 10px rgba(15,39,68,.04); }
+    h2 { color:var(--navy); margin-top:0; font-size:1.25rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; margin-top:14px; }
+    .plan { border:1px solid var(--border); border-radius:12px; padding:18px; background:#FAFBFD; }
+    .plan h3 { margin:0 0 6px; color:var(--blue); font-size:1.08rem; }
+    .price { font-size:1.3rem; font-weight:700; color:var(--navy); margin:6px 0; }
+    .sub { color:var(--muted); font-size:.88rem; margin:0 0 10px; }
+    .plan ul { margin:0; padding-left:18px; font-size:.93rem; }
+    .links { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .link-btn { display:block; text-decoration:none; background:#FAFBFD; border:1px solid var(--border); border-radius:10px; padding:16px; color:var(--navy); font-weight:600; }
+    .link-btn span { display:block; font-weight:400; font-size:.86rem; color:var(--muted); margin-top:4px; }
+    .link-btn:hover { border-color:var(--blue); background:#EEF4FC; }
+    footer { text-align:center; color:var(--muted); font-size:.86rem; padding:24px 16px 36px; border-top:1px solid var(--border); background:#fff; }
+    footer a { color:var(--blue); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">PRIME DESK SOLUTIONS — RDC</div>
+    <h1>PRIMEDESK SCHOOLFLOW</h1>
+    <p>Informations officielles, tarification et documents légaux de l’application Android de gestion scolaire (version 1.0.0).</p>
+  </header>
+
+  <nav>
+    <a class="active" href="./">Accueil &amp; Tarifs</a>
+    <a href="./confidentialite.html">Confidentialité</a>
+    <a href="./conditions.html">Conditions (CGU)</a>
+    <a href="./suppression-compte.html">Suppression de compte</a>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h2>Documents juridiques officiels</h2>
+      <div class="links">
+        <a class="link-btn" href="./confidentialite.html">
+          Politique de confidentialité
+          <span>Données traitées, permissions Android, sécurité et droits.</span>
+        </a>
+        <a class="link-btn" href="./conditions.html">
+          Conditions Générales d’Utilisation
+          <span>Formules, renouvellement manuel, période de grâce et lecture seule.</span>
+        </a>
+        <a class="link-btn" href="./suppression-compte.html">
+          Suppression de compte et données
+          <span>Procédure publique Google Play et délais de traitement.</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Formules commerciales (taux central : 1 USD = 2 300 FC)</h2>
+      <div class="grid">
+        <div class="plan">
+          <h3>ESSENTIEL</h3>
+          <div class="price">25 USD / mois</div>
+          <p class="sub">57 500 FC/mois · 250 USD/an (575 000 FC)</p>
+          <ul>
+            <li>Jusqu’à 300 élèves actifs</li>
+            <li>3 comptes utilisateurs</li>
+            <li>14 jours d’essai gratuit</li>
+          </ul>
+        </div>
+        <div class="plan">
+          <h3>PROFESSIONNEL</h3>
+          <div class="price">50 USD / mois</div>
+          <p class="sub">115 000 FC/mois · 500 USD/an (1 150 000 FC)</p>
+          <ul>
+            <li>Jusqu’à 800 élèves actifs</li>
+            <li>10 comptes utilisateurs</li>
+            <li>14 jours d’essai gratuit</li>
+          </ul>
+        </div>
+        <div class="plan">
+          <h3>INSTITUTIONNEL</h3>
+          <div class="price">100 USD / mois</div>
+          <p class="sub">230 000 FC/mois · 1 000 USD/an (2 300 000 FC)</p>
+          <ul>
+            <li>Jusqu’à 3 000 élèves actifs</li>
+            <li>25 comptes utilisateurs</li>
+            <li>14 jours d’essai gratuit</li>
+          </ul>
+        </div>
+      </div>
+      <p style="margin:14px 0 0;font-size:.9rem;color:var(--muted);">Les fiches enseignants sont distinctes des comptes utilisateurs connectables. Après expiration, une période de grâce de 10 jours s’applique avant passage en mode lecture seule (aucune donnée supprimée automatiquement).</p>
+    </section>
+
+    <section class="card">
+      <h2>Contact officiel</h2>
+      <p style="margin:0;">
+        <strong>PRIME DESK SOLUTIONS</strong> — Fondateur et Directeur général : <strong>BOUTROS NSENGA SOLA</strong><br>
+        Av. MOSEKA N°23, Commune de Likasi, Likasi, Haut-Katanga, République démocratique du Congo<br>
+        Téléphone : <a href="tel:+243849712724">+243 849 712 724</a> · WhatsApp : <a href="https://wa.me/243970308150">+243 970 308 150</a><br>
+        E-mail : <a href="mailto:laurentlouis949@gmail.com">laurentlouis949@gmail.com</a><br>
+        Horaires du support : lundi au samedi, de 08h00 à 17h00.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 PRIME DESK SOLUTIONS · PRIMEDESK SCHOOLFLOW v1.0.0 (<code>com.aistudio.schoolflow.prmdsk</code>)<br>
+    Droit applicable : République démocratique du Congo (RDC) · <a href="./confidentialite.html">Confidentialité</a> · <a href="./conditions.html">CGU</a> · <a href="./suppression-compte.html">Suppression de compte</a>
+  </footer>
+</body>
+</html>
